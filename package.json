@@ -1,0 +1,1 @@
+{"description":"BM College Fun Hub - fun games for Barisal BM College students","engines":{"node":">=18"},"main":"server.js","name":"bm-college-fun-hub","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
